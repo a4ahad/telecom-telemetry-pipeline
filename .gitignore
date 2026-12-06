@@ -6,9 +6,7 @@ __pycache__/
 
 # Data Lakehouse local storage
 data/raw/*
-data/processed/*
 !data/raw/.gitkeep
-!data/processed/.gitkeep
 
 # OS specific files
 .DS_Store
