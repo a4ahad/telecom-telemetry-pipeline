@@ -10,10 +10,11 @@ An interactive 3-page Power BI report built on **500,000 telemetry readings** ac
 ### Interactive Demos
 
 #### 1. Network Health Overview
-[Overview_demo.gif]
+<img src="https://raw.githubusercontent.com/a4ahad/telecom-telemetry-pipeline/main/powerbi/Overview_demo.gif" alt="Network Health Overview" width="100%" />
 
 #### 2. Device Drill-Down
-[DeviceDrill_demo.gif]
+<img src="https://raw.githubusercontent.com/a4ahad/telecom-telemetry-pipeline/main/powerbi/DeviceDrill_demo.gif" alt="Device Drill-Down" width="100%" />
 
 #### 3. Data Quality Check
-[DataQuality_demo.gif]
+<img src="https://raw.githubusercontent.com/a4ahad/telecom-telemetry-pipeline/main/powerbi/DataQuality_demo.gif" alt="Data Quality Check" width="100%" />
+
