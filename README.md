@@ -1,13 +1,16 @@
-[https://img.shields.io/badge/python-3.12-blue]
-[https://img.shields.io/badge/Apache_Spark-v3.5+-orange?logo=apachespark]
-[https://img.shields.io/badge/Power_BI-Desktop-F2C811?logo=powerbi&logoColor=black]
-[https://img.shields.io/badge/Architecture-Medallion_Lakehouse-cyan]
-[https://img.shields.io/badge/Docker-Supported-blue?logo=docker]
+<p>
+  <img src="https://img.shields.io/badge/python-3.12-blue" alt="Python Version" />
+  <img src="https://img.shields.io/badge/Apache_Spark-v3.5+-orange?logo=apachespark" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/Power_BI-Desktop-F2C811?logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Architecture-Medallion_Lakehouse-cyan" alt="Data Architecture" />
+  <img src="https://img.shields.io/badge/Docker-Supported-blue?logo=docker" alt="Docker Supported" />
+</p>
 
-[picture/Fleet%20Profiling.png]
-[picture/StreamlitAppUI.png]
-[picture/StreamlitAppUI2.png]
-[picture/qStreamlitAppUI.png]
+<img src="https://raw.githubusercontent.com/a4ahad/telecom-telemetry-pipeline/main/picture/Fleet%20Profiling.png" alt="Fleet Profiling" width="100%" />
+<img src="https://raw.githubusercontent.com/a4ahad/telecom-telemetry-pipeline/main/picture/StreamlitAppUI.png" alt="Streamlit App UI" width="100%" />
+<img src="https://raw.githubusercontent.com/a4ahad/telecom-telemetry-pipeline/main/picture/StreamlitAppUI2.png" alt="Streamlit App UI 2" width="100%" />
+<img src="https://raw.githubusercontent.com/a4ahad/telecom-telemetry-pipeline/main/picture/qStreamlitAppUI.png" alt="Streamlit App UI 3" width="100%" />
+
 
 # ⚡ Telecom Telemetry Ingestion Pipeline & NOC Dashboard
 
